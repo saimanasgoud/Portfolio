@@ -109,8 +109,7 @@ const tips = [
   }, []);
 
   return (
-    <main className="hig pt-0 space-y-0 text-center">
-      
+<main className="w-full min-h-screen pt-22 space-y-0 text-center">      
       {/* Intro Section */}
       <Intro />
 

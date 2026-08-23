@@ -50,7 +50,7 @@ export default function Connect() {
     <section
       id="contact"
       ref={ref}
-      className="w-full px-4 md:px-12 text-center space-y-6 py-12 bg-gray-50 rounded-lg shadow-lg"
+      className="w-full px-4 mt-24 md:px-14 text-center space-y-6 py-12 bg-gray-50 rounded-lg shadow-lg"
     >
       <motion.h2
         className="text-3xl font-bold mb-6 text-green-500"

@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import { Eye, EyeOff, Download, ExternalLink, Loader2, Printer } from "lucide-react";
+// import codingImage from "../public/sai-coding.jpg";
 
 export default function Resume() {
   const [showPreview, setShowPreview] = useState(false);
@@ -21,17 +22,30 @@ export default function Resume() {
   };
 
   return (
-    <main className="mx-auto rounded-lg w-full text-center py-24 px-4 mt-27 min-h-screen bg-gradient-to-b from-gray-100 to-gray-200 dark:from-gray-900 dark:to-gray-600 transition">
-      
-      <h2 style={{"margin-top": -75}} className="text-4xl font-bold mb-4 text-green-600 dark:text-green-400">
+    <main className="mx-auto rounded-lg w-full text-center py-24 px-4 mt-16 min-h-screen bg-gradient-to-b from-gray-100 to-gray-200 dark:from-gray-900 dark:to-gray-600 transition">
+
+      <h2 style={{ "margin-top": -75 }} className="text-4xl font-bold mb-4 text-green-600 dark:text-green-400">
         My Resume
       </h2>
-
+      
+      <img
+        // src={codingImage}
+        src="/portfolio/sai-coding.jpg"
+        alt="Coding Illustration"
+        className="absolute bottom-10 right-0 w-[500px] opacity-20 pointer-events-none select-none"
+      />
       <p className="text-gray-700 dark:text-gray-300 mb-6 max-w-2xl mx-auto">
         View, download, or preview my resume below.
         <br />
         For better mobile experience, use desktop mode.
       </p>
+      {/* 
+      <div className="flex justify-center mb-10">
+        <img
+          src={codingImage}
+          alt="Sai Manas Coding"
+className="w-[350px] md:w-[420px] rounded-xl shadow-xl hover:scale-110 transition duration-500"        />
+      </div> */}
 
       {/* Summary Card */}
       <div className="max-w-xl mx-auto bg-white dark:bg-gray-800 rounded-2xl shadow-xl hover:shadow-4x2 transition-all duration-600 p-6 mb-10 border border-gray-200 dark:border-purple-900 transform hover:-translate-y-2">
@@ -103,7 +117,7 @@ export default function Resume() {
           )}
         </section>
       )}
-      
+
       <p className="text-gray-500 dark:text-gray-400 text-sm mt-6">
         Improved UI • Hover animations • Smooth gradients • Clean layout<br />
         Last Updated: January 2025 • File Size: ~120 KB

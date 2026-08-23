@@ -138,7 +138,7 @@ export default function Skillset() {
           title="Additional Skills"
           icon={FaTools}
           colorClass="text-pink-600"
-          animationClass="animate-fadeInUp delay-500"
+          animationClass="animate-fadeInUp delay-700"
         >
           <ul className="list-disc list-inside space-y-2">
             <li>Agile methodologies & teamwork</li>
@@ -155,7 +155,7 @@ export default function Skillset() {
   title="Spring Boot"
   icon={FaServer}
   colorClass="text-green-700"
-  animationClass="animate-fadeInUp delay-700"
+  animationClass="animate-fadeInUp delay-800"
 >
   <ul className="list-disc list-inside space-y-2">
     <li>Developed RESTful APIs with Spring Boot</li>
@@ -172,7 +172,7 @@ export default function Skillset() {
   title="Postman"
   icon={FaTools}
   colorClass="text-orange-500"
-  animationClass="animate-fadeInUp delay-800"
+  animationClass="animate-fadeInUp delay-900"
 >
   <ul className="list-disc list-inside space-y-2">
     <li>API testing & automation with Postman</li>
@@ -188,7 +188,7 @@ export default function Skillset() {
   title="MySQL Workbench"
   icon={FaDatabase}
   colorClass="text-blue-600"
-  animationClass="animate-fadeInUp delay-900"
+  animationClass="animate-fadeInUp delay-1000"
 >
   <ul className="list-disc list-inside space-y-2">
     <li>Designed ER diagrams & relational schemas</li>

@@ -33,19 +33,34 @@
 
 /* Delays for staggered effects */
 .delay-100 {
-  animation-delay: 0.1s;
+  animation-delay: 0.6s;
 }
 .delay-200 {
-  animation-delay: 0.2s;
+  animation-delay: 1.2s;
 }
 .delay-300 {
-  animation-delay: 0.3s;
+  animation-delay: 1.8s;
 }
 .delay-400 {
-  animation-delay: 0.4s;
+  animation-delay: 2.4s;
 }
 .delay-500 {
-  animation-delay: 0.5s;
+  animation-delay: 3.0s;
+}
+.delay-600 {
+  animation-delay: 3.6s;
+}
+.delay-700 {
+  animation-delay: 4.2s;
+}
+.delay-800 {
+  animation-delay: 4.8s;
+}
+.delay-900 {
+  animation-delay: 5.4s;
+}
+.delay-1000 {
+  animation-delay: 6.0s;
 }
 
 /* Optional smooth hover & transitions */

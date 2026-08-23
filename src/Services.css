@@ -1,4 +1,8 @@
 /* Animations.css */
+.body{
+  background: linear-gradient(to right, #1e3a8a, #4f46e5);
+}
+
 .blink{
     animation: blink 30s step-start infinite;
   }

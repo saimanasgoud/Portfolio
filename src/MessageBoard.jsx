@@ -430,7 +430,7 @@ export default function MessageBoard() {
     const content = messageText.trim();
     if (!content) return;
     if (!userName || !userEmail) {
-      alert("Please enter your name & email first.");
+      alert("Please enter your name & email to post a message.");
       setShowUserPopup(true);
       return;
     }
@@ -474,23 +474,23 @@ export default function MessageBoard() {
     setEditingText("");
   };
 
-const deleteMessage = async (m) => {
-  // allow owner or admin
-  if (m.email !== userEmail && !isAdmin) {
-    alert("You can only delete your own message.");
-    return;
-  }
+  const deleteMessage = async (m) => {
+    // allow owner or admin
+    if (m.email !== userEmail && !isAdmin) {
+      alert("You can only delete your own message.");
+      return;
+    }
 
-  if (!confirm("Delete this message?")) return;
+    if (!confirm("Delete this message?")) return;
 
-  try {
-    await remove(ref(db, `messages/${m.id}`));
-    alert("Message deleted successfully.");
-  } catch (error) {
-    console.error("Error deleting message:", error);
-    alert("Failed to delete message.");
-  }
-};
+    try {
+      await remove(ref(db, `messages/${m.id}`));
+      alert("Message deleted successfully.");
+    } catch (error) {
+      console.error("Error deleting message:", error);
+      alert("Failed to delete message.");
+    }
+  };
 
 
   /* ---------------------------
@@ -825,7 +825,7 @@ const deleteMessage = async (m) => {
                       <span className="w-10 text-orange-500 font-medium">Email</span>
                       <input
                         value={tempEmail}
-                        placeholder="el@elevengmail.com⚡💌"
+                        placeholder="el.eleven@gmail.com⚡💌"
                         onChange={(e) => setTempEmail(e.target.value)}
                         className="flex-1 p-2 border rounded"
                       />
@@ -877,7 +877,6 @@ const deleteMessage = async (m) => {
                       Resend OTP
                     </button>
                   </div>
-
 
 
                   <div className="flex justify-end space-x-3">
@@ -1092,24 +1091,24 @@ const deleteMessage = async (m) => {
 
                         {/* edit & delete only for owner */}
                         {/* Edit only for owner */}
-{m.email === userEmail && (
-  <button
-    onClick={() => startEditMessage(m)}
-    className="block w-full px-4 py-2 text-left cursor-pointer text-sm hover:bg-gray-100"
-  >
-    Edit
-  </button>
-)}
+                        {m.email === userEmail && (
+                          <button
+                            onClick={() => startEditMessage(m)}
+                            className="block w-full px-4 py-2 text-left cursor-pointer text-sm hover:bg-gray-100"
+                          >
+                            Edit
+                          </button>
+                        )}
 
-{/* Delete for owner or admin */}
-{(m.email === userEmail || isAdmin) && (
-  <button
-    onClick={() => deleteMessage(m)}
-    className="block w-full px-4 py-2 text-left cursor-pointer text-sm hover:bg-gray-100 text-red-600"
-  >
-    Delete
-  </button>
-)}
+                        {/* Delete for owner or admin */}
+                        {(m.email === userEmail || isAdmin) && (
+                          <button
+                            onClick={() => deleteMessage(m)}
+                            className="block w-full px-4 py-2 text-left cursor-pointer text-sm hover:bg-gray-100 text-red-600"
+                          >
+                            Delete
+                          </button>
+                        )}
 
 
                         {/* pin if allowed */}

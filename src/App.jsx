@@ -45,7 +45,7 @@ import Navbar from "./Navbar";
 import Home from "./Home";
 import Resume from "./Resume";
 import Footer from "./Footer";
-import Certificate from "./Certificate";
+import Services from "./Services";
 import Skillset from "./Skillset";
 import MessageBoard from "./MessageBoard";
 import Projects from "./Projects";
@@ -66,7 +66,7 @@ export default function App() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/skillset" element={<Skillset />} />
-          <Route path="/certificate" element={<Certificate />} />
+          <Route path="/services" element={<Services />} />
           <Route path="/resume" element={<Resume />} />
           <Route path="/InteractionPoint" element={<MessageBoard />} />
           <Route path="/messageboard" element={<MessageBoard />} />
